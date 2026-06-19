@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sanaligusreftca.github.io/cn-cns-jingcai-com/sitemap.xml
